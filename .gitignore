@@ -1,0 +1,12 @@
+# raw experiment data (large / not redistributed)
+*.mp4
+*.avi
+calibration.png
+results/
+
+# MATLAB / OS cruft
+*.asv
+*.autosave
+slprj/
+.DS_Store
+~$*
